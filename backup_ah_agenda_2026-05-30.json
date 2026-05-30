@@ -1,0 +1,129 @@
+{
+  "hearings": [
+    {
+      "id": "h1",
+      "title": "Conciliação Cível - Dissolução de Sociedade",
+      "type": "conciliacao",
+      "date": "2026-05-30",
+      "time": "14:30",
+      "caseNumber": "5001243-12.2023.8.21.0001",
+      "clientName": "Marta Silveira Mendes",
+      "opponentName": "SulLog Distribuição S/A",
+      "courtName": "3ª Vara Cível da Comarca de Porto Alegre - RS",
+      "notes": "Proposta limite de acordo em R$ 120.000,00 parcelado em até 10x. Marta participará por videoconferência da sua residência.",
+      "reminderMinutes": 30,
+      "alarmEnabled": true,
+      "checklist": [
+        "Confirmar link do Teams ou Zoom com a Vara",
+        "Verificar procuração com poderes para transigir e firmar acordos",
+        "Garantir envio de cópia do RG de Marta para instrução de ata"
+      ]
+    },
+    {
+      "id": "h3",
+      "title": "Sustentação Oral - Apelação Cível",
+      "type": "sustentacao",
+      "date": "2026-05-30",
+      "time": "18:00",
+      "caseNumber": "1003412-88.2022.8.26.0100",
+      "clientName": "TecnoSmart Soluções Digitais",
+      "opponentName": "Procon Municipal de São Paulo",
+      "courtName": "4ª Câmara de Direito Público do TJSP",
+      "notes": "Julgamento virtual assíncrono. Enviar memoriais gravados em vídeo de 10 minutos conforme regimento interno.",
+      "reminderMinutes": 15,
+      "alarmEnabled": true,
+      "checklist": [
+        "Gravar vídeo mp4 em alta definição com postura e vestimenta formal",
+        "Certificar que o tamanho do arquivo está abaixo de 50MB antes do upload",
+        "Despachar minuta de memoriais por e-mail com o desembargador relator"
+      ],
+      "aiChecklistGenerated": false
+    },
+    {
+      "title": "Audiência ",
+      "type": "instrucao",
+      "date": "2026-05-30",
+      "time": "08:54",
+      "caseNumber": "Processo não informado",
+      "clientName": "Anderson Silva ",
+      "opponentName": "Não listado",
+      "courtName": "Fórum não especificado",
+      "notes": "",
+      "reminderMinutes": 5,
+      "alarmEnabled": false,
+      "checklist": [
+        "Confirmar recebimento do link de videoconferência ou endereço físico",
+        "Ligar para o cliente um dia antes para alinhamento final",
+        "Verificar documentação de identificação oficial no ato da audiência"
+      ],
+      "id": "h-1780141439542"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "title": "Apresentar Contestação em Cobrança",
+      "deadlineDate": "2026-06-01",
+      "priority": "high",
+      "status": "todo",
+      "caseNumber": "5001243-12.2023.8.21.0001",
+      "clientName": "Marta Silveira Mendes",
+      "description": "Preparar teses subsidiárias de excesso de execução e requerer perícia contábil."
+    },
+    {
+      "id": "t2",
+      "title": "Protocolar Recurso Ordinário",
+      "deadlineDate": "2026-06-04",
+      "priority": "high",
+      "status": "doing",
+      "caseNumber": "5042131-45.2024.8.21.0001",
+      "clientName": "José Valdemar dos Santos",
+      "description": "Análise de nulidade por cerceamento de defesa técnica devido ao indeferimento de contradita."
+    },
+    {
+      "id": "t3",
+      "title": "Recolher Guias de Custas Iniciais",
+      "deadlineDate": "2026-06-09",
+      "priority": "medium",
+      "status": "todo",
+      "description": "Enviar guias PDF para a TecnoSmart e confirmar agendamento bancário de quitação."
+    }
+  ],
+  "clients": [
+    {
+      "id": "c1",
+      "name": "Marta Silveira Mendes",
+      "phone": "(51) 99876-1212",
+      "email": "marta.mendes@gmail.com",
+      "cpfCnpj": "023.412.980-45",
+      "linkedCases": [
+        "5001243-12.2023.8.21.0001"
+      ],
+      "notes": "Diretora financeira da SulLog. Ação de dissolução de sociedade c/c apuração de haveres."
+    },
+    {
+      "id": "c2",
+      "name": "José Valdemar dos Santos",
+      "phone": "(51) 98112-4532",
+      "email": "jose.santos@terra.com.br",
+      "cpfCnpj": "143.987.521-10",
+      "linkedCases": [
+        "5042131-45.2024.8.21.0001"
+      ],
+      "notes": "Reclamante na reclamatória trabalhista contra Construções Rocha Ltda."
+    },
+    {
+      "id": "c3",
+      "name": "TecnoSmart Soluções Digitais",
+      "phone": "(11) 4002-8922",
+      "email": "juridico@tecnosmart.com",
+      "cpfCnpj": "12.453.987/0001-99",
+      "linkedCases": [
+        "1003412-88.2022.8.26.0100"
+      ],
+      "notes": "Consultoria corporativa mensal. Defesa administrativa contra multas do Procon e ANPD."
+    }
+  ],
+  "exportedAt": "2026-05-30T11:50:50.001Z",
+  "banca": "AH Advocacia e Consultoria Jurídica"
+}
